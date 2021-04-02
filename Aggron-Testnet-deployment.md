@@ -1,3 +1,5 @@
+Deployment commit: 21cf8eabe7675a190c8f8860ccd392b4c49176a3
+
 ### Issuer Type Script
 
 ```
