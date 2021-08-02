@@ -1,3 +1,5 @@
+- 1: IndexOutOfBound
+- 2: ItemMissing
 ```
     IndexOutOfBound = 1,
     ItemMissing = 2,
