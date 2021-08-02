@@ -1,5 +1,17 @@
+|  Error Code   | Reason  |
+|  ----  | ----  |
+| 1  | IndexOutOfBound |
+| 2  | ItemMissing |
+| 2  | ItemMissing |
+| 2  | ItemMissing |
+| 2  | ItemMissing |
+
 - 1: IndexOutOfBound
 - 2: ItemMissing
+- 3: LengthNotEnough
+- 4: Encoding
+- 5: IssuerDataInvalid (The data of issuer cell is invalid, please check the issuer cell data)
+- 6: IssuerCellsCountError (The count of issuer cell error, )
 ```
     IndexOutOfBound = 1,
     ItemMissing = 2,
