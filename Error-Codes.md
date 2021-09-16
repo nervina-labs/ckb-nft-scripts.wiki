@@ -39,4 +39,4 @@
 | 37  | LockedNFTCannotAddExtInfo: The NFT cannot be added ext_info when the NFT is locked  |
 | 38  | LockedNFTCannotDestroy: The NFT cannot be destroyed when the NFT is locked  |
 | 39  | LockedNFTCannotUpdateCharacteristic: The NFT characteristic cannot be changed when the NFT is locked  |
-| 40  | FirstInputWitnessNoneError: The witness of the first input should not be empty when the issuer or the class cell wants to authorize |
+| 40  | GroupInputWitnessNoneError: The witness of the first group input should not be empty for issuer, class, and NFT cells |
