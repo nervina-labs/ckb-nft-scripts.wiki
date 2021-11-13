@@ -4,7 +4,7 @@
 code_hash: 0x3a6897ab78ad10d028d0c5ef375545e66bfdffd01f3a369b5b07906078e04f6d
 hash_type: type
 
-tx_hash: 0xbec4ce4a0a1d8545c63189340e1ff7accbf6669c8d5f5cd7bd76059b4fc89f5c
+tx_hash: 0x4410efbdfb83c58198a10eae621a3169c4f8f776cb4c2dd61b69947b1f4b922a
 dep_type: dep_group
 ```
 
