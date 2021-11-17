@@ -19,3 +19,14 @@ tx_hash: 0xf61190cf09c83a5c06d932edb983cd8d8fe50ec56972e622bf96a7ce5dfc4970
 index: 0x0
 dep_type: dep_group
 ```
+
+### class-type
+
+```
+code_hash: "0x4b488e0893b7aba6543282be74a58eee1fd8039c1b31cc2481257ad7db8259f5"
+hash_type: type
+
+tx_hash: "0xa2f849140866e4deefb0ac80a36d430bb709e12c9c4e6b498c7dc2837b957d5e"
+index: 0x0
+dep_type: dep_group
+```
