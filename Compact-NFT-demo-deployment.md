@@ -26,7 +26,7 @@ dep_type: dep_group
 code_hash: "0x4b488e0893b7aba6543282be74a58eee1fd8039c1b31cc2481257ad7db8259f5"
 hash_type: type
 
-tx_hash: "0xa6fbf7e36aebf3169a39a8a8bc2462185baa6f6c0300e45cea2b0839ba540e18"
+tx_hash: "0x86bb076d74ea36215516863d8815c0fa682f13e1c13c2b3a475a16b6ea280a7e"
 index: 0x0
 dep_type: dep_group
 ```
