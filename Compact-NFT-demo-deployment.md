@@ -23,10 +23,10 @@ dep_type: dep_group
 ### class-type
 
 ```
-code_hash: "0x4b488e0893b7aba6543282be74a58eee1fd8039c1b31cc2481257ad7db8259f5"
+code_hash: 0x4b488e0893b7aba6543282be74a58eee1fd8039c1b31cc2481257ad7db8259f5
 hash_type: type
 
-tx_hash: "0x86bb076d74ea36215516863d8815c0fa682f13e1c13c2b3a475a16b6ea280a7e"
+tx_hash: 0xb4c14c234c2fd387cd826fe86c59e9726ec31d13a46021d9cd048f9a2babe295
 index: 0x0
 dep_type: dep_group
 ```
